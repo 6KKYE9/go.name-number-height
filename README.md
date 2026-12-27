@@ -1,2 +1,37 @@
 # go.name-number-height
-Store and manage Go language practice code for learning basic data types and inputs methods
+
+学 Go 时的练手小作业：从键盘读一行「姓名 学号 身高」，拆开再格式化打印出来。
+
+功能看着简单，但对刚上手的人来说，`fmt.Scanf` 的占位符和 `Printf` 的小数位控制最容易绕晕，自己敲一遍比看十遍文档管用。
+
+## 跑起来
+
+```bash
+go run .
+```
+
+按提示输一行，空格隔开：
+
+```
+张三 2026001 1.75
+```
+
+输出：
+
+```
+📋 输入信息汇总：
+姓名：张三
+学号：2026001
+身高：1.75 米
+```
+
+## 学到的东西
+
+- `fmt.Scanf("%s %s %f", ...)`：一次读多个不同类型的值
+- `&` 取地址：把变量的地址交给 `Scanf` 才能写进去
+- `%.2f`：身高固定保留两位小数
+- `err != nil`：输入格式不对时怎么给提示
+
+## License
+
+MIT
